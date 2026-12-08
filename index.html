@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cintia – Digital Designer</title>
+  <meta name="description" content="Portfolio de Cintia: diseño digital, UI/UX y conceptos creativos.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- NAVEGACIÓN GLASSMORPHISM -->
+<nav class="nav-glass">
+  <a href="#inicio" class="nav-brand">Cintia García</a>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#inicio" data-i18n="nav_home">Inicio</a>
+    <a href="#trabajos" data-i18n="nav_work">Trabajo</a>
+    <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+    <a href="#servicios" data-i18n="nav_services">Qué hago</a>
+  </div>
+
+  <!-- IDIOMAS -->
+  <div class="nav-language">
+    <button type="button" class="active" data-lang="es">ES</button>
+    <span class="separator">|</span>
+    <button type="button" data-lang="en">EN</button>
+  </div>
+
+  <a href="#contacto" class="nav-cta" data-i18n="nav_cta">Hablemos</a>
+
+  <button class="nav-toggle" id="navToggle"
+          aria-label="Abrir menú" aria-expanded="false"
+          aria-controls="navLinks">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<main>
+  <!-- INICIO -->
+  <section class="hero" id="inicio">
+    <div class="hero__name">
+      <span>Cintia</span>
+      <span>García</span>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section intro">
+    <div class="container">
+      <p class="intro__text" data-typewriter data-i18n-html="intro_text">Soy <span class="outline">digital designer</span> con experiencia en marketing y negocios. Me gusta la tipografía cuidada, las composiciones limpias y esos detalles distintivos que hacen que un diseño se sienta completo.</p>
+    </div>
+  </section>
+
+  <!-- TRABAJO DESTACADO -->
+  <section class="work" id="trabajos">
+    <h2 class="sr-only" data-i18n="work_sr">Trabajo</h2>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span data-i18n="work_marquee">Trabajo</span><i>//</i>
+          <span class="outline" data-i18n="work_featured">Trabajo destacado</span><i>//</i>
+          <span data-i18n="work_featured">Trabajo destacado</span><i>//</i>
+        </div>
+        <div class="marquee__group">
+          <span data-i18n="work_featured">Trabajo destacado</span><i>//</i>
+          <span class="outline" data-i18n="work_featured">Trabajo destacado</span><i>//</i>
+          <span data-i18n="work_featured">Trabajo destacado</span><i>//</i>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <ul class="work__grid">
+          <li class="project">
+            <a href="#proyecto-uno" data-project="uno" data-cursor="Ver">
+              <div class="project__img"></div>
+              <h3 class="project__name">Balanzen</h3>
+              <p class="project__type" data-i18n="p1_type">Café y Pilates</p>
+            </a>
+          </li>
+
+          <li class="project">
+            <a href="#proyecto-dos" data-project="dos" data-cursor="Ver">
+              <div class="project__img"></div>
+              <h3 class="project__name">Biophest</h3>
+              <p class="project__type" data-i18n="p2_type">Festival Biofílico</p>
+            </a>
+          </li>
+
+          <li class="project">
+            <a href="#proyecto-tres" data-project="tres" data-cursor="Ver">
+              <div class="project__img"></div>
+              <h3 class="project__name">Arkitekt</h3>
+              <p class="project__type" data-i18n="p3_type">Revista de Arquitectura</p>
+            </a>
+          </li>
+
+          <li class="project">
+            <a href="#proyecto-cuatro" data-project="cuatro" data-cursor="Ver">
+              <div class="project__img"></div>
+              <h3 class="project__name">Raíz España</h3>
+              <p class="project__type" data-i18n="p4_type">Branding y experiencia digital hortofrutícola.</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENTANA EMERGENTE DE PROYECTO -->
+  <div class="project-popup" id="projectPopup">
+    <div class="project-popup__content">
+      <button class="project-popup__close" id="closePopup">×</button>
+      <p id="popupCategory"></p>
+      <h2 id="popupTitle"></h2>
+      <p id="popupDescription"></p>
+      <div class="project-popup__gallery" id="popupGallery"></div>
+
+      <div class="project-popup__gallery">
+        <div class="project-gallery active" id="gallery-uno">
+          <img src="assets/img/Balanzen -Mock up street posters.jpg" alt="Portada Balanzen">
+          <img src="assets/img/Poster Balanzen atril cafeteria.png" alt="Carteles Balanzen">
+          <img src="assets/img/Poster Balanzen Marrón.png" alt="Carteles Balanzen">
+          <img src="assets/img/Poster Lata y pie Balanzen.png" alt="Carteles Balanzen">
+          <img src="assets/img/Poster Balanzen Metro.png" alt="Carteles Balanzen">
+        </div>
+        <div class="project-gallery" id="gallery-dos">
+          <img src="assets/img/Flyer_Mockup_BIOFEST.png" alt="Folleto Biophest">
+        </div>
+        <div class="project-gallery" id="gallery-tres">
+          <img src="assets/img/Googie portada.png" alt="Portada Arkitekt">
+          <img src="assets/img/googie era espacial - 1.png" alt="Arkitekt 1">
+          <img src="assets/img/googie neon - 5.png" alt="Arkitekt 5">
+          <img src="assets/img/Googie ciudades del futuro - 2.png" alt="Arkitekt 2">
+          <img src="assets/img/googie era espacial - 3.png" alt="Arkitekt 3">
+          <img src="assets/img/Articulo googie interiorismo - 4.png" alt="Arkitekt 4">
+        </div>
+        <div class="project-gallery" id="gallery-cuatro">
+          <img src="assets/img/pimiento mockup.png" alt="pimiento">
+          <img src="assets/img/Mockup brandbook logotipo.png" alt="logotipo">
+          <img src="assets/img/Mockup brandbook app movil.png" alt="app movil">
+          <img src="assets/img/Mockup brandbook tipografia.png" alt="tipografía">
+          <img src="assets/img/melon Mock up.png" alt="melon">
+          <img src="assets/img/Carteleria.png" alt="Cartelería">
+          <img src="assets/img/Cartel grande supermercado.png" alt="Cartel supermercado">
+          <img src="assets/img/Mockup brandbook publico y tono.png" alt="Publico y tono">
+          <img src="assets/img/Tote bag y movil.png" alt="Tote bag">
+          <img src="assets/img/moodboard.jpg" alt="Moodboard">
+          <img src="assets/img/Cartel fruta mockup.png" alt="Cartel fruta">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOBRE MÍ -->
+  <section class="about" id="sobre-mi">
+    <div class="marquee about__marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+          <span class="outline" data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+          <span data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+          <span class="outline" data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+        </div>
+        <div class="marquee__group">
+          <span data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+          <span class="outline" data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+          <span data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+          <span class="outline" data-i18n="about_marquee">SOBRE MÍ</span><i>//</i>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container about__grid">
+        <div class="about__photo" role="img" aria-label="Foto de Cintia"></div>
+
+        <div class="about__text">
+          <h2 data-i18n-html="about_title">Hola, soy <span class="outline">Cintia</span></h2>
+          <p class="about__lead" data-i18n="about_lead">Curiosa y optimista por naturaleza</p>
+          <p data-i18n="about_body">Vengo del mundo del marketing y el business, hasta que me crucé con el diseño. Por eso no solo busco que las cosas se vean bonitas, sino que comuniquen y tengan un porqué. Me encanta experimentar hasta dar con ese detalle que marca la diferencia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUÉ HAGO -->
+  <section class="services" id="servicios">
+    <h2 class="sr-only" data-i18n="services_marquee">Qué hago</h2>
+    <div class="marquee marquee--reverse" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span data-i18n="services_marquee">Qué hago</span><i>//</i>
+          <span class="outline" data-i18n="services_marquee">Qué hago</span><i>//</i>
+          <span data-i18n="services_marquee">Qué hago</span><i>//</i>
+          <span class="outline" data-i18n="services_marquee">Qué hago</span><i>//</i>
+        </div>
+        <div class="marquee__group">
+          <span data-i18n="services_marquee">Qué hago</span><i>//</i>
+          <span class="outline" data-i18n="services_marquee">Qué hago</span><i>//</i>
+          <span data-i18n="services_marquee">Qué hago</span><i>//</i>
+          <span class="outline" data-i18n="services_marquee">Qué hago</span><i>//</i>
+        </div>
+      </div>
+    </div>
+    <div class="section">
+      <div class="container">
+        <ul class="services__list">
+          <li class="service">
+            <h3 data-i18n="s1_title">Diseño Digital</h3>
+            <p data-i18n="s1_desc">Creatividades publicitarias · Banners · Campañas digitales</p>
+          </li>
+          <li class="service">
+            <h3 data-i18n="s2_title">Diseño Gráfico</h3>
+            <p data-i18n="s2_desc">Branding · Identidad Visual · Composición</p>
+          </li>
+          <li class="service">
+            <h3>Figma</h3>
+            <p data-i18n="s3_desc">Diseño · UX/UI · Interfaces y Prototipos</p>
+          </li>
+          <li class="service">
+            <h3 data-i18n="s4_title">Dirección de Arte</h3>
+            <p data-i18n="s4_desc">Conceptualización · Storytelling · Dirección Visual</p>
+          </li>
+          <li class="service">
+            <h3>HTML / CSS</h3>
+            <p data-i18n="s5_desc">Integración de código · Ajustes menores · Personalización</p>
+          </li>
+          <li class="service">
+            <h3>Adobe Creative</h3>
+            <p>Illustrator · Photoshop · After Effects · InDesign</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section contact" id="contacto">
+    <div class="container">
+      <h2 class="contact__title" data-i18n-html="contact_title">¿Tienes un proyecto <span class="outline">en mente?</span></h2>
+      <p class="contact__text" data-i18n="contact_text">Cuéntame un poco sobre él.</p>
+
+      <a class="contact__mail" href="mailto:tuemail@ejemplo.com" data-cursor="Escribe">tuemail@ejemplo.com ↗</a>
+
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/cintia-garc%C3%ADa-aracil/">Linkedin</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- PIE -->
+<footer class="footer">
+  <div class="footer__cols">
+    <div>
+      <h3 data-i18n="f_col1">Estudio</h3>
+      <a href="#inicio" data-i18n="nav_home">Inicio</a>
+      <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+    </div>
+    <div>
+      <h3 data-i18n="f_col2">Trabajo</h3>
+      <a href="#trabajos" data-i18n="f_projects">Proyectos</a>
+      <a href="#servicios" data-i18n="nav_services">Qué hago</a>
+    </div>
+    <div>
+      <h3>Info</h3>
+      <a href="#contacto" data-i18n="f_contact">Contacto</a>
+      <a href="https://www.linkedin.com/in/cintia-garc%C3%ADa-aracil/">Linkedin</a>
+    </div>
+  </div>
+
+  <p class="footer__legal">© 2026 Cintia · Digital Designer</p>
+</footer>
+
+<script src="assets/JavaScript.js"></script>
+</body>
+</html>
