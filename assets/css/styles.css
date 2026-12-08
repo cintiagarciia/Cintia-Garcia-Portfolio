@@ -684,7 +684,7 @@ button:focus-visible {
 .project__img {
   aspect-ratio: 4 / 5;
   border-radius: 0.8rem;
-  background-image: url("../img/Poster\ Lata\ y\ pie\ Balanzen.png");
+  background-image: url("../img/Poster\ Lata\ y\ pie\ Balanzen.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -693,15 +693,15 @@ button:focus-visible {
 }
 
 .project:nth-child(2) .project__img {
-  background-image: url("../img/Folleto\ Biophest.png");
+  background-image: url("../img/Folleto\ Biophest.jpg");
 }
 
 .project:nth-child(3) .project__img {
-  background-image: url("../img/Revistas\ Arkitekt\ en\ bolso\ de\ cuero.png");
+  background-image: url("../img/Revistas\ Arkitekt\ en\ bolso\ de\ cuero.jpg");
 }
 
 .project:nth-child(4) .project__img {
-  background-image: url("../img/Prtada\ con\ el\ mapa\ 2.png");
+  background-image: url("../img/Prtada\ con\ el\ mapa\ 2.jpg");
 }
 
 .project a:hover .project__img {
